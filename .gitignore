@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+work/
+technical-proof/node_modules/
+technical-proof/dist/
+technical-proof/coverage/
+assets/source/*.zip
+__pycache__/
+

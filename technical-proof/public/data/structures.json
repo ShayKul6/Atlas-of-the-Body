@@ -1,0 +1,88 @@
+[
+  {
+    "atlasId": "aot-proof-right-clavicle",
+    "displayName": "Right clavicle",
+    "region": "right shoulder",
+    "structureType": "bone",
+    "placeholderDescription": "A proof-only clavicle mesh used to test selection and visibility controls.",
+    "source": {
+      "dataset": "BodyParts3D Release 4.0",
+      "fmaId": "FMA13322",
+      "representationId": "BP10225",
+      "elementFiles": [
+        "FJ3362.obj"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "reviewStatus": "TECHNICAL PROOF \u2014 NOT MEDICALLY APPROVED"
+  },
+  {
+    "atlasId": "aot-proof-right-scapula",
+    "displayName": "Right scapula",
+    "region": "right shoulder",
+    "structureType": "bone",
+    "placeholderDescription": "A proof-only scapula mesh used to test spatial orientation and isolation.",
+    "source": {
+      "dataset": "BodyParts3D Release 4.0",
+      "fmaId": "FMA13395",
+      "representationId": "BP10144",
+      "elementFiles": [
+        "FJ3384.obj"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "reviewStatus": "TECHNICAL PROOF \u2014 NOT MEDICALLY APPROVED"
+  },
+  {
+    "atlasId": "aot-proof-right-humerus",
+    "displayName": "Right humerus",
+    "region": "right shoulder",
+    "structureType": "bone",
+    "placeholderDescription": "A proof-only humerus mesh used to test content-to-mesh linkage.",
+    "source": {
+      "dataset": "BodyParts3D Release 4.0",
+      "fmaId": "FMA23130",
+      "representationId": "BP10197",
+      "elementFiles": [
+        "FJ3368.obj"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "reviewStatus": "TECHNICAL PROOF \u2014 NOT MEDICALLY APPROVED"
+  },
+  {
+    "atlasId": "aot-proof-right-pectoralis-major",
+    "displayName": "Right pectoralis major",
+    "region": "right shoulder",
+    "structureType": "muscle",
+    "placeholderDescription": "A proof-only muscle mesh assembled from two source elements.",
+    "source": {
+      "dataset": "BodyParts3D Release 4.0",
+      "fmaId": "FMA13373",
+      "representationId": "BP6969",
+      "elementFiles": [
+        "FJ1446.obj",
+        "FJ1464.obj"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "reviewStatus": "TECHNICAL PROOF \u2014 NOT MEDICALLY APPROVED"
+  },
+  {
+    "atlasId": "aot-proof-right-serratus-anterior",
+    "displayName": "Right serratus anterior",
+    "region": "right shoulder",
+    "structureType": "muscle",
+    "placeholderDescription": "A proof-only muscle mesh used because deltoid and supraspinatus are unavailable in this package.",
+    "source": {
+      "dataset": "BodyParts3D Release 4.0",
+      "fmaId": "FMA13398",
+      "representationId": "BP6959",
+      "elementFiles": [
+        "FJ1459.obj"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "reviewStatus": "TECHNICAL PROOF \u2014 NOT MEDICALLY APPROVED"
+  }
+]

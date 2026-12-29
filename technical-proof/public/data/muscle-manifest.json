@@ -1,0 +1,382 @@
+{
+  "file": "/assets/major-muscles.glb",
+  "byteSize": 18177836,
+  "groups": [
+    {
+      "atlasId": "aot-muscle-pecs",
+      "nodeName": "aot-muscle-pecs",
+      "commonName": "Pecs",
+      "anatomicalName": "Pectoralis major",
+      "region": "Upper body",
+      "location": "Main chest muscle",
+      "conceptIds": [
+        "FMA34686"
+      ],
+      "sourceFiles": [
+        "FJ1446.obj",
+        "FJ1446M.obj",
+        "FJ1464.obj",
+        "FJ1464M.obj"
+      ],
+      "vertexCount": 12984,
+      "triangleCount": 17300
+    },
+    {
+      "atlasId": "aot-muscle-biceps",
+      "nodeName": "aot-muscle-biceps",
+      "commonName": "Biceps",
+      "anatomicalName": "Biceps brachii",
+      "region": "Upper body",
+      "location": "Front of the upper arm",
+      "conceptIds": [
+        "FMA37682",
+        "FMA37683"
+      ],
+      "sourceFiles": [
+        "FJ1478.obj",
+        "FJ1478M.obj",
+        "FJ1512.obj",
+        "FJ1512M.obj"
+      ],
+      "vertexCount": 5574,
+      "triangleCount": 6564
+    },
+    {
+      "atlasId": "aot-muscle-triceps",
+      "nodeName": "aot-muscle-triceps",
+      "commonName": "Triceps",
+      "anatomicalName": "Triceps brachii",
+      "region": "Upper body",
+      "location": "Back of the upper arm",
+      "conceptIds": [
+        "FMA37692",
+        "FMA37693",
+        "FMA37694"
+      ],
+      "sourceFiles": [
+        "FJ1477.obj",
+        "FJ1477M.obj",
+        "FJ1479.obj",
+        "FJ1479M.obj",
+        "FJ1480.obj",
+        "FJ1480M.obj"
+      ],
+      "vertexCount": 6805,
+      "triangleCount": 10052
+    },
+    {
+      "atlasId": "aot-muscle-deltoids",
+      "nodeName": "aot-muscle-deltoids",
+      "commonName": "Deltoids",
+      "anatomicalName": "Deltoid muscle",
+      "region": "Upper body",
+      "location": "Rounded shoulder cap",
+      "conceptIds": [
+        "FMA34676"
+      ],
+      "sourceFiles": [
+        "FJ1467.obj",
+        "FJ1467M.obj",
+        "FJ1468.obj",
+        "FJ1468M.obj",
+        "FJ1513.obj",
+        "FJ1513M.obj"
+      ],
+      "vertexCount": 10373,
+      "triangleCount": 10812
+    },
+    {
+      "atlasId": "aot-muscle-traps",
+      "nodeName": "aot-muscle-traps",
+      "commonName": "Traps",
+      "anatomicalName": "Trapezius",
+      "region": "Upper body",
+      "location": "Upper back and neck",
+      "conceptIds": [
+        "FMA32529"
+      ],
+      "sourceFiles": [
+        "FJ1554.obj",
+        "FJ1554M.obj"
+      ],
+      "vertexCount": 7070,
+      "triangleCount": 8920
+    },
+    {
+      "atlasId": "aot-muscle-obliques",
+      "nodeName": "aot-muscle-obliques",
+      "commonName": "Obliques",
+      "anatomicalName": "External abdominal oblique",
+      "region": "Core / torso",
+      "location": "Sides of the abdomen",
+      "conceptIds": [
+        "FMA13335"
+      ],
+      "sourceFiles": [
+        "FJ1452.obj",
+        "FJ1452M.obj"
+      ],
+      "vertexCount": 127800,
+      "triangleCount": 223652
+    },
+    {
+      "atlasId": "aot-muscle-serratus",
+      "nodeName": "aot-muscle-serratus",
+      "commonName": "Serratus",
+      "anatomicalName": "Serratus anterior",
+      "region": "Core / torso",
+      "location": "Side of the ribs",
+      "conceptIds": [
+        "FMA13397"
+      ],
+      "sourceFiles": [
+        "FJ1459.obj",
+        "FJ1459M.obj"
+      ],
+      "vertexCount": 56915,
+      "triangleCount": 98424
+    },
+    {
+      "atlasId": "aot-muscle-rhomboids",
+      "nodeName": "aot-muscle-rhomboids",
+      "commonName": "Rhomboids",
+      "anatomicalName": "Rhomboid major and minor",
+      "region": "Upper body",
+      "location": "Between the shoulder blades",
+      "conceptIds": [
+        "FMA13379",
+        "FMA13380"
+      ],
+      "sourceFiles": [
+        "FJ1536.obj",
+        "FJ1536M.obj",
+        "FJ1537.obj",
+        "FJ1537M.obj"
+      ],
+      "vertexCount": 13131,
+      "triangleCount": 18816
+    },
+    {
+      "atlasId": "aot-muscle-rotator-cuff",
+      "nodeName": "aot-muscle-rotator-cuff",
+      "commonName": "Rotator cuff",
+      "anatomicalName": "Supraspinatus, infraspinatus, teres minor and subscapularis",
+      "region": "Upper body",
+      "location": "Deep muscles stabilizing the shoulder",
+      "conceptIds": [
+        "FMA9629",
+        "FMA32546",
+        "FMA32550",
+        "FMA13413"
+      ],
+      "sourceFiles": [
+        "FJ1500.obj",
+        "FJ1500M.obj",
+        "FJ1504.obj",
+        "FJ1504M.obj",
+        "FJ1506.obj",
+        "FJ1506M.obj",
+        "FJ1508.obj",
+        "FJ1508M.obj"
+      ],
+      "vertexCount": 9483,
+      "triangleCount": 8684
+    },
+    {
+      "atlasId": "aot-muscle-forearms",
+      "nodeName": "aot-muscle-forearms",
+      "commonName": "Forearms",
+      "anatomicalName": "Anterior and posterior forearm muscle groups",
+      "region": "Upper body",
+      "location": "Lower arm and grip muscles",
+      "conceptIds": [
+        "FMA38456",
+        "FMA38488"
+      ],
+      "sourceFiles": [
+        "FJ1472.obj",
+        "FJ1472M.obj",
+        "FJ1475.obj",
+        "FJ1475M.obj",
+        "FJ1484.obj",
+        "FJ1484M.obj",
+        "FJ1487.obj",
+        "FJ1487M.obj",
+        "FJ1489.obj",
+        "FJ1489M.obj",
+        "FJ1490.obj",
+        "FJ1490M.obj",
+        "FJ1491.obj",
+        "FJ1491M.obj",
+        "FJ1492.obj",
+        "FJ1492M.obj",
+        "FJ1493.obj",
+        "FJ1493M.obj",
+        "FJ1494.obj",
+        "FJ1494M.obj",
+        "FJ1495.obj",
+        "FJ1495M.obj",
+        "FJ1496.obj",
+        "FJ1496M.obj",
+        "FJ1497.obj",
+        "FJ1497M.obj",
+        "FJ1498.obj",
+        "FJ1498M.obj",
+        "FJ1499.obj",
+        "FJ1499M.obj",
+        "FJ1502.obj",
+        "FJ1502M.obj",
+        "FJ1503.obj",
+        "FJ1503M.obj",
+        "FJ1505.obj",
+        "FJ1505M.obj",
+        "FJ1517.obj",
+        "FJ1517M.obj"
+      ],
+      "vertexCount": 82900,
+      "triangleCount": 100788
+    },
+    {
+      "atlasId": "aot-muscle-glutes",
+      "nodeName": "aot-muscle-glutes",
+      "commonName": "Glutes",
+      "anatomicalName": "Gluteus maximus, medius and minimus",
+      "region": "Lower body",
+      "location": "Posterior hip and buttock",
+      "conceptIds": [
+        "FMA22314",
+        "FMA22315",
+        "FMA22317"
+      ],
+      "sourceFiles": [
+        "FJ1418.obj",
+        "FJ1418M.obj",
+        "FJ1419.obj",
+        "FJ1419M.obj",
+        "FJ1420.obj",
+        "FJ1420M.obj"
+      ],
+      "vertexCount": 14858,
+      "triangleCount": 19880
+    },
+    {
+      "atlasId": "aot-muscle-quadriceps",
+      "nodeName": "aot-muscle-quadriceps",
+      "commonName": "Quadriceps",
+      "anatomicalName": "Quadriceps femoris",
+      "region": "Lower body",
+      "location": "Front of the thigh",
+      "conceptIds": [
+        "FMA22429"
+      ],
+      "sourceFiles": [
+        "FJ1433.obj",
+        "FJ1433M.obj",
+        "FJ1441.obj",
+        "FJ1441M.obj",
+        "FJ1442.obj",
+        "FJ1442M.obj",
+        "FJ1443.obj",
+        "FJ1443M.obj"
+      ],
+      "vertexCount": 25638,
+      "triangleCount": 42376
+    },
+    {
+      "atlasId": "aot-muscle-hamstrings",
+      "nodeName": "aot-muscle-hamstrings",
+      "commonName": "Hamstrings",
+      "anatomicalName": "Biceps femoris, semitendinosus and semimembranosus",
+      "region": "Lower body",
+      "location": "Back of the thigh",
+      "conceptIds": [
+        "FMA22357",
+        "FMA22438",
+        "FMA45887",
+        "FMA45890"
+      ],
+      "sourceFiles": [
+        "FJ1395.obj",
+        "FJ1395M.obj",
+        "FJ1435.obj",
+        "FJ1435M.obj",
+        "FJ1436.obj",
+        "FJ1436M.obj",
+        "FJ1444.obj",
+        "FJ1444M.obj"
+      ],
+      "vertexCount": 16897,
+      "triangleCount": 28324
+    },
+    {
+      "atlasId": "aot-muscle-calves",
+      "nodeName": "aot-muscle-calves",
+      "commonName": "Calves",
+      "anatomicalName": "Gastrocnemius and soleus",
+      "region": "Lower body",
+      "location": "Back of the lower leg",
+      "conceptIds": [
+        "FMA45956",
+        "FMA45959",
+        "FMA22542"
+      ],
+      "sourceFiles": [
+        "FJ1394.obj",
+        "FJ1394M.obj",
+        "FJ1397.obj",
+        "FJ1397M.obj",
+        "FJ1437.obj",
+        "FJ1437M.obj"
+      ],
+      "vertexCount": 13369,
+      "triangleCount": 22624
+    },
+    {
+      "atlasId": "aot-muscle-hip-flexors",
+      "nodeName": "aot-muscle-hip-flexors",
+      "commonName": "Hip flexors",
+      "anatomicalName": "Iliopsoas (psoas major and iliacus)",
+      "region": "Lower body",
+      "location": "Front of the hip",
+      "conceptIds": [
+        "FMA18060",
+        "FMA22310"
+      ],
+      "sourceFiles": [
+        "FJ1422.obj",
+        "FJ1422M.obj",
+        "FJ1431.obj",
+        "FJ1431M.obj"
+      ],
+      "vertexCount": 12165,
+      "triangleCount": 15524
+    },
+    {
+      "atlasId": "aot-muscle-adductors",
+      "nodeName": "aot-muscle-adductors",
+      "commonName": "Adductors",
+      "anatomicalName": "Adductor longus, brevis and magnus",
+      "region": "Lower body",
+      "location": "Inner thigh",
+      "conceptIds": [
+        "FMA22441",
+        "FMA22442",
+        "FMA22443"
+      ],
+      "sourceFiles": [
+        "FJ1401.obj",
+        "FJ1401M.obj",
+        "FJ1402.obj",
+        "FJ1402M.obj",
+        "FJ1403.obj",
+        "FJ1403M.obj"
+      ],
+      "vertexCount": 14374,
+      "triangleCount": 20104
+    }
+  ],
+  "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science. Modified for a local, non-medically-approved muscle-selection proof.",
+  "knownGaps": [
+    "Latissimus dorsi, rectus abdominis, and erector spinae are not sufficiently mapped in this source package."
+  ]
+}

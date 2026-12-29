@@ -1,0 +1,33 @@
+{
+  "aot-proof-right-clavicle": {
+    "nodeName": "aot-proof-right-clavicle",
+    "sourceFiles": [
+      "FJ3362.obj"
+    ]
+  },
+  "aot-proof-right-scapula": {
+    "nodeName": "aot-proof-right-scapula",
+    "sourceFiles": [
+      "FJ3384.obj"
+    ]
+  },
+  "aot-proof-right-humerus": {
+    "nodeName": "aot-proof-right-humerus",
+    "sourceFiles": [
+      "FJ3368.obj"
+    ]
+  },
+  "aot-proof-right-pectoralis-major": {
+    "nodeName": "aot-proof-right-pectoralis-major",
+    "sourceFiles": [
+      "FJ1446.obj",
+      "FJ1464.obj"
+    ]
+  },
+  "aot-proof-right-serratus-anterior": {
+    "nodeName": "aot-proof-right-serratus-anterior",
+    "sourceFiles": [
+      "FJ1459.obj"
+    ]
+  }
+}

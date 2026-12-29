@@ -1,0 +1,131 @@
+{
+  "assetRevision": "bodyparts3d-r4-proof-1",
+  "file": "/assets/shoulder-proof.glb",
+  "byteSize": 2294848,
+  "sha256": "acf836a8559dd3e806ffc69b54bb0e144f16486a771aeb76ebc92bcad21b0a44",
+  "sourceArchive": "partof_BP3D_4.0_obj_99.zip",
+  "sourceArchiveSha256": "9fbc713fffeee924a5a657d9813d84d7eb957bded63adb854931dd5e3eb61c97",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science, licensed under CC BY 4.0. Modified for a local technical proof; not medically approved product content.",
+  "modifications": [
+    "Selected six OBJ element files representing five right-shoulder structures",
+    "Combined two source elements into one pectoralis-major mesh",
+    "Converted millimetres to metres",
+    "Converted source Z-up coordinates to glTF Y-up coordinates",
+    "Applied proof-only holographic materials",
+    "Packed geometry into one glTF 2.0 binary file"
+  ],
+  "knownLimitations": [
+    "Deltoid and supraspinatus were not available in the selected reduced source package",
+    "No source mesh has received human anatomical approval",
+    "The source OBJ header contains a legacy CC BY-SA 2.1 Japan notice while the publisher's current database page states CC BY 4.0; public distribution remains blocked pending legal review"
+  ],
+  "structures": [
+    {
+      "atlasId": "aot-proof-right-clavicle",
+      "nodeName": "aot-proof-right-clavicle",
+      "sourceFiles": [
+        "FJ3362.obj"
+      ],
+      "vertexCount": 583,
+      "triangleCount": 1146,
+      "boundsMeters": {
+        "min": [
+          -0.145277,
+          1.30862,
+          0.0544125
+        ],
+        "max": [
+          -0.00966165,
+          1.35544,
+          0.14694800000000002
+        ]
+      }
+    },
+    {
+      "atlasId": "aot-proof-right-scapula",
+      "nodeName": "aot-proof-right-scapula",
+      "sourceFiles": [
+        "FJ3384.obj"
+      ],
+      "vertexCount": 13118,
+      "triangleCount": 26172,
+      "boundsMeters": {
+        "min": [
+          -0.166464,
+          1.1839600000000001,
+          -0.00508275
+        ],
+        "max": [
+          -0.0570538,
+          1.3498599999999998,
+          0.102856
+        ]
+      }
+    },
+    {
+      "atlasId": "aot-proof-right-humerus",
+      "nodeName": "aot-proof-right-humerus",
+      "sourceFiles": [
+        "FJ3368.obj"
+      ],
+      "vertexCount": 2233,
+      "triangleCount": 3784,
+      "boundsMeters": {
+        "min": [
+          -0.240841,
+          1.0292000000000001,
+          0.0510391
+        ],
+        "max": [
+          -0.14009000000000002,
+          1.33654,
+          0.100219
+        ]
+      }
+    },
+    {
+      "atlasId": "aot-proof-right-pectoralis-major",
+      "nodeName": "aot-proof-right-pectoralis-major",
+      "sourceFiles": [
+        "FJ1446.obj",
+        "FJ1464.obj"
+      ],
+      "vertexCount": 6499,
+      "triangleCount": 8650,
+      "boundsMeters": {
+        "min": [
+          -0.18784800000000001,
+          1.10478,
+          0.081
+        ],
+        "max": [
+          -0.00481557,
+          1.3138,
+          0.21935300000000002
+        ]
+      }
+    },
+    {
+      "atlasId": "aot-proof-right-serratus-anterior",
+      "nodeName": "aot-proof-right-serratus-anterior",
+      "sourceFiles": [
+        "FJ1459.obj"
+      ],
+      "vertexCount": 28465,
+      "triangleCount": 49212,
+      "boundsMeters": {
+        "min": [
+          -0.144392,
+          1.07816,
+          -0.00526406
+        ],
+        "max": [
+          -0.0577297,
+          1.3483800000000001,
+          0.157592
+        ]
+      }
+    }
+  ]
+}

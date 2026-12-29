@@ -1,0 +1,25 @@
+{
+  "file": "/assets/body-surface.glb",
+  "sourceFile": "FJ2810.obj",
+  "displayName": "Adult body surface",
+  "byteSize": 4901152,
+  "vertexCount": 102467,
+  "triangleCount": 203382,
+  "boundsMeters": {
+    "min": [
+      -0.33411900000000005,
+      -0.07811119999999999,
+      -0.0452476
+    ],
+    "max": [
+      0.332825,
+      1.64136,
+      0.246783
+    ]
+  },
+  "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science. Modified for a local, non-medically-approved viewer proof.",
+  "notice": "Proof-only source. Public distribution remains blocked pending licence review.",
+  "modifications": [
+    "Anterior pelvic surface flattened to create a neutral, non-explicit learning silhouette."
+  ]
+}
