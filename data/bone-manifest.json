@@ -1,0 +1,474 @@
+{
+  "file": "./assets/major-bones.glb",
+  "byteSize": 12614180,
+  "groups": [
+    {
+      "atlasId": "aot-bone-skull",
+      "nodeName": "aot-bone-skull",
+      "commonName": "Skull",
+      "anatomicalName": "Cranium and facial skeleton",
+      "region": "Head and trunk",
+      "location": "Protects the brain and shapes the face",
+      "conceptIds": [
+        "FMA52734",
+        "FMA52735",
+        "FMA52736",
+        "FMA52737",
+        "FMA52740",
+        "FMA9613",
+        "FMA9711",
+        "FMA52747",
+        "FMA52745",
+        "FMA52741",
+        "FMA9710"
+      ],
+      "sourceFiles": [
+        "FJ3199.obj",
+        "FJ3200.obj",
+        "FJ3265.obj",
+        "FJ3269.obj",
+        "FJ3272.obj",
+        "FJ3274.obj",
+        "FJ3281.obj",
+        "FJ3287.obj",
+        "FJ3309.obj",
+        "FJ3371.obj",
+        "FJ3375.obj",
+        "FJ3378.obj",
+        "FJ3380.obj",
+        "FJ3386.obj",
+        "FJ3392.obj",
+        "FJ3394.obj",
+        "FJ3395.obj"
+      ],
+      "vertexCount": 69326,
+      "triangleCount": 116392
+    },
+    {
+      "atlasId": "aot-bone-mandible",
+      "nodeName": "aot-bone-mandible",
+      "commonName": "Jaw",
+      "anatomicalName": "Mandible",
+      "region": "Head and trunk",
+      "location": "Lower jaw",
+      "conceptIds": [
+        "FMA52748"
+      ],
+      "sourceFiles": [
+        "FJ3289.obj"
+      ],
+      "vertexCount": 2845,
+      "triangleCount": 5576
+    },
+    {
+      "atlasId": "aot-bone-spine",
+      "nodeName": "aot-bone-spine",
+      "commonName": "Spine",
+      "anatomicalName": "Vertebral column",
+      "region": "Head and trunk",
+      "location": "Central supporting column of the back",
+      "conceptIds": [
+        "FMA9914"
+      ],
+      "sourceFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj"
+      ],
+      "vertexCount": 35996,
+      "triangleCount": 60164
+    },
+    {
+      "atlasId": "aot-bone-ribs",
+      "nodeName": "aot-bone-ribs",
+      "commonName": "Ribs",
+      "anatomicalName": "Costae",
+      "region": "Head and trunk",
+      "location": "Curved bones forming the thoracic cage",
+      "conceptIds": [
+        "FMA7574"
+      ],
+      "sourceFiles": [
+        "FJ3225.obj",
+        "FJ3226.obj",
+        "FJ3227.obj",
+        "FJ3228.obj",
+        "FJ3229.obj",
+        "FJ3230.obj",
+        "FJ3231.obj",
+        "FJ3232.obj",
+        "FJ3233.obj",
+        "FJ3234.obj",
+        "FJ3235.obj",
+        "FJ3236.obj",
+        "FJ3330.obj",
+        "FJ3331.obj",
+        "FJ3332.obj",
+        "FJ3334.obj",
+        "FJ3336.obj",
+        "FJ3338.obj",
+        "FJ3340.obj",
+        "FJ3342.obj",
+        "FJ3344.obj",
+        "FJ3346.obj",
+        "FJ3347.obj",
+        "FJ3348.obj"
+      ],
+      "vertexCount": 85983,
+      "triangleCount": 170762
+    },
+    {
+      "atlasId": "aot-bone-sternum",
+      "nodeName": "aot-bone-sternum",
+      "commonName": "Breastbone",
+      "anatomicalName": "Sternum",
+      "region": "Head and trunk",
+      "location": "Flat bone at the center of the chest",
+      "conceptIds": [
+        "FMA12215"
+      ],
+      "sourceFiles": [
+        "FJ3290.obj"
+      ],
+      "vertexCount": 1446,
+      "triangleCount": 2546
+    },
+    {
+      "atlasId": "aot-bone-pelvis",
+      "nodeName": "aot-bone-pelvis",
+      "commonName": "Pelvis",
+      "anatomicalName": "Hip bones and sacrum",
+      "region": "Head and trunk",
+      "location": "Bony ring connecting the trunk and lower limbs",
+      "conceptIds": [
+        "FMA16585",
+        "FMA16202"
+      ],
+      "sourceFiles": [
+        "FJ3152.obj",
+        "FJ3288.obj",
+        "FJ3393.obj"
+      ],
+      "vertexCount": 7832,
+      "triangleCount": 14628
+    },
+    {
+      "atlasId": "aot-bone-clavicles",
+      "nodeName": "aot-bone-clavicles",
+      "commonName": "Collarbones",
+      "anatomicalName": "Clavicles",
+      "region": "Upper limbs",
+      "location": "Connect the sternum to the shoulder girdle",
+      "conceptIds": [
+        "FMA13321"
+      ],
+      "sourceFiles": [
+        "FJ3237.obj",
+        "FJ3362.obj"
+      ],
+      "vertexCount": 1185,
+      "triangleCount": 2322
+    },
+    {
+      "atlasId": "aot-bone-scapulae",
+      "nodeName": "aot-bone-scapulae",
+      "commonName": "Shoulder blades",
+      "anatomicalName": "Scapulae",
+      "region": "Upper limbs",
+      "location": "Flat bones on the upper back",
+      "conceptIds": [
+        "FMA13394"
+      ],
+      "sourceFiles": [
+        "FJ3279.obj",
+        "FJ3384.obj"
+      ],
+      "vertexCount": 27186,
+      "triangleCount": 54278
+    },
+    {
+      "atlasId": "aot-bone-humeri",
+      "nodeName": "aot-bone-humeri",
+      "commonName": "Upper arm bones",
+      "anatomicalName": "Humeri",
+      "region": "Upper limbs",
+      "location": "Between shoulder and elbow",
+      "conceptIds": [
+        "FMA13303"
+      ],
+      "sourceFiles": [
+        "FJ3262.obj",
+        "FJ3368.obj"
+      ],
+      "vertexCount": 4306,
+      "triangleCount": 7628
+    },
+    {
+      "atlasId": "aot-bone-radii",
+      "nodeName": "aot-bone-radii",
+      "commonName": "Radius bones",
+      "anatomicalName": "Radii",
+      "region": "Upper limbs",
+      "location": "Thumb-side bones of the forearms",
+      "conceptIds": [
+        "FMA23463"
+      ],
+      "sourceFiles": [
+        "FJ3277.obj",
+        "FJ3349.obj"
+      ],
+      "vertexCount": 756,
+      "triangleCount": 1304
+    },
+    {
+      "atlasId": "aot-bone-ulnae",
+      "nodeName": "aot-bone-ulnae",
+      "commonName": "Ulna bones",
+      "anatomicalName": "Ulnae",
+      "region": "Upper limbs",
+      "location": "Little-finger-side bones of the forearms",
+      "conceptIds": [
+        "FMA23466"
+      ],
+      "sourceFiles": [
+        "FJ3286.obj",
+        "FJ3391.obj"
+      ],
+      "vertexCount": 996,
+      "triangleCount": 1658
+    },
+    {
+      "atlasId": "aot-bone-hands",
+      "nodeName": "aot-bone-hands",
+      "commonName": "Hand bones",
+      "anatomicalName": "Carpals, metacarpals and manual phalanges",
+      "region": "Upper limbs",
+      "location": "Bones of the wrists, palms and fingers",
+      "conceptIds": [
+        "FMA23889",
+        "FMA9612",
+        "FMA23914"
+      ],
+      "sourceFiles": [
+        "FJ3183.obj",
+        "FJ3184.obj",
+        "FJ3186.obj",
+        "FJ3187.obj",
+        "FJ3188.obj",
+        "FJ3193.obj",
+        "FJ3194.obj",
+        "FJ3196.obj",
+        "FJ3197.obj",
+        "FJ3198.obj",
+        "FJ3240.obj",
+        "FJ3243.obj",
+        "FJ3246.obj",
+        "FJ3249.obj",
+        "FJ3252.obj",
+        "FJ3257.obj",
+        "FJ3261.obj",
+        "FJ3268.obj",
+        "FJ3276.obj",
+        "FJ3278.obj",
+        "FJ3283.obj",
+        "FJ3284.obj",
+        "FJ3285.obj",
+        "FJ3291.obj",
+        "FJ3292.obj",
+        "FJ3296.obj",
+        "FJ3297.obj",
+        "FJ3299.obj",
+        "FJ3303.obj",
+        "FJ3304.obj",
+        "FJ3306.obj",
+        "FJ3313.obj",
+        "FJ3314.obj",
+        "FJ3316.obj",
+        "FJ3317.obj",
+        "FJ3318.obj",
+        "FJ3322.obj",
+        "FJ3323.obj",
+        "FJ3325.obj",
+        "FJ3326.obj",
+        "FJ3327.obj",
+        "FJ3350.obj",
+        "FJ3352.obj",
+        "FJ3354.obj",
+        "FJ3356.obj",
+        "FJ3358.obj",
+        "FJ3361.obj",
+        "FJ3367.obj",
+        "FJ3374.obj",
+        "FJ3382.obj",
+        "FJ3383.obj",
+        "FJ3388.obj",
+        "FJ3389.obj",
+        "FJ3390.obj"
+      ],
+      "vertexCount": 12331,
+      "triangleCount": 19948
+    },
+    {
+      "atlasId": "aot-bone-femora",
+      "nodeName": "aot-bone-femora",
+      "commonName": "Thigh bones",
+      "anatomicalName": "Femora",
+      "region": "Lower limbs",
+      "location": "Between hip and knee",
+      "conceptIds": [
+        "FMA9611"
+      ],
+      "sourceFiles": [
+        "FJ3259.obj",
+        "FJ3365.obj"
+      ],
+      "vertexCount": 3197,
+      "triangleCount": 6306
+    },
+    {
+      "atlasId": "aot-bone-patellae",
+      "nodeName": "aot-bone-patellae",
+      "commonName": "Kneecaps",
+      "anatomicalName": "Patellae",
+      "region": "Lower limbs",
+      "location": "Small bones at the front of the knees",
+      "conceptIds": [
+        "FMA24485"
+      ],
+      "sourceFiles": [
+        "FJ3275.obj",
+        "FJ3381.obj"
+      ],
+      "vertexCount": 358,
+      "triangleCount": 616
+    },
+    {
+      "atlasId": "aot-bone-tibiae",
+      "nodeName": "aot-bone-tibiae",
+      "commonName": "Shinbones",
+      "anatomicalName": "Tibiae",
+      "region": "Lower limbs",
+      "location": "Larger, medial bones of the lower legs",
+      "conceptIds": [
+        "FMA24476"
+      ],
+      "sourceFiles": [
+        "FJ3282.obj",
+        "FJ3387.obj"
+      ],
+      "vertexCount": 1737,
+      "triangleCount": 3356
+    },
+    {
+      "atlasId": "aot-bone-fibulae",
+      "nodeName": "aot-bone-fibulae",
+      "commonName": "Fibula bones",
+      "anatomicalName": "Fibulae",
+      "region": "Lower limbs",
+      "location": "Slender, lateral bones of the lower legs",
+      "conceptIds": [
+        "FMA24479"
+      ],
+      "sourceFiles": [
+        "FJ3260.obj",
+        "FJ3366.obj"
+      ],
+      "vertexCount": 1170,
+      "triangleCount": 2266
+    },
+    {
+      "atlasId": "aot-bone-feet",
+      "nodeName": "aot-bone-feet",
+      "commonName": "Foot bones",
+      "anatomicalName": "Tarsals, metatarsals and pedal phalanges",
+      "region": "Lower limbs",
+      "location": "Bones of the ankles, midfeet and toes",
+      "conceptIds": [
+        "FMA24491",
+        "FMA24492",
+        "FMA24493"
+      ],
+      "sourceFiles": [
+        "FJ3179.obj",
+        "FJ3180.obj",
+        "FJ3181.obj",
+        "FJ3182.obj",
+        "FJ3185.obj",
+        "FJ3189.obj",
+        "FJ3190.obj",
+        "FJ3191.obj",
+        "FJ3192.obj",
+        "FJ3195.obj",
+        "FJ3241.obj",
+        "FJ3244.obj",
+        "FJ3247.obj",
+        "FJ3250.obj",
+        "FJ3253.obj",
+        "FJ3256.obj",
+        "FJ3258.obj",
+        "FJ3264.obj",
+        "FJ3267.obj",
+        "FJ3271.obj",
+        "FJ3280.obj",
+        "FJ3293.obj",
+        "FJ3294.obj",
+        "FJ3295.obj",
+        "FJ3298.obj",
+        "FJ3300.obj",
+        "FJ3301.obj",
+        "FJ3302.obj",
+        "FJ3305.obj",
+        "FJ3307.obj",
+        "FJ3308.obj",
+        "FJ3310.obj",
+        "FJ3311.obj",
+        "FJ3312.obj",
+        "FJ3315.obj",
+        "FJ3319.obj",
+        "FJ3320.obj",
+        "FJ3321.obj",
+        "FJ3324.obj",
+        "FJ3328.obj",
+        "FJ3329.obj",
+        "FJ3351.obj",
+        "FJ3353.obj",
+        "FJ3355.obj",
+        "FJ3357.obj",
+        "FJ3359.obj",
+        "FJ3360.obj",
+        "FJ3364.obj",
+        "FJ3370.obj",
+        "FJ3373.obj",
+        "FJ3377.obj",
+        "FJ3385.obj"
+      ],
+      "vertexCount": 18218,
+      "triangleCount": 30328
+    }
+  ],
+  "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science. Modified for a local, non-medically-approved bone-selection proof.",
+  "knownGaps": [
+    "Foundation groups combine paired and small bones; individual-bone study remains future work."
+  ]
+}
