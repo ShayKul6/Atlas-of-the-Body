@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
-    "build": "tsc --noEmit && vite build && node scripts/sync-local-preview.mjs",
+    "build": "tsc --noEmit && vite build",
+    "build:local-preview": "pnpm run build && node scripts/sync-local-preview.mjs",
     "test": "vitest run",
     "validate:asset": "node scripts/validate-glb.mjs && node scripts/validate-glb.mjs public/assets/body-surface.glb && node scripts/validate-glb.mjs public/assets/major-muscles.glb && node scripts/validate-glb.mjs public/assets/major-bones.glb",
     "check": "pnpm validate:asset && pnpm test && pnpm build"
