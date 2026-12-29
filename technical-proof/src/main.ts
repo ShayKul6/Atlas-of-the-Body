@@ -42,7 +42,7 @@ function renderLanding(): void {
 
           <div class="hero-visual" aria-label="Conceptual anatomical visualization">
             <div class="visual-orbit orbit-one" aria-hidden="true"></div><div class="visual-orbit orbit-two" aria-hidden="true"></div>
-            <img src="/images/anatomy-hero.png" alt="Conceptual holographic full-body anatomy illustration" />
+            <img src="./images/anatomy-hero.png" alt="Conceptual holographic full-body anatomy illustration" />
             <div class="visual-label label-top"><span></span> Whole-body orientation</div>
             <div class="visual-label label-bottom"><span></span> Interactive 3D explorer</div>
           </div>
@@ -69,7 +69,7 @@ function renderLanding(): void {
             <div class="window-bar"><i></i><i></i><i></i><span>atlas / body overview</span></div>
             <div class="window-body">
               <div class="window-rail"><b></b><b></b><b></b><b></b></div>
-              <div class="window-stage"><img src="/images/anatomy-hero.png" alt="" /></div>
+              <div class="window-stage"><img src="./images/anatomy-hero.png" alt="" /></div>
               <div class="window-copy"><small>BODY OVERVIEW</small><strong>Explore freely</strong><span>Rotate · Zoom · Reorient</span></div>
             </div>
           </div>
@@ -100,7 +100,7 @@ function renderAtlas(layerType: "muscles" | "bones"): void {
     listLabel: "Major bone groups",
     viewerTitle: "Major bone explorer",
     viewerPill: "Bone view",
-    manifest: "/data/bone-manifest.json",
+    manifest: "./data/bone-manifest.json",
     regions: ["Head and trunk", "Upper limbs", "Lower limbs"],
     proofNote: "Selected major structures for orientation — not a complete anatomy set. Paired and small bones are grouped. This is one reference configuration; anatomy varies between people.",
   } : {
@@ -113,7 +113,7 @@ function renderAtlas(layerType: "muscles" | "bones"): void {
     listLabel: "Major muscle groups",
     viewerTitle: "Major muscle explorer",
     viewerPill: "Muscle view",
-    manifest: "/data/muscle-manifest.json",
+    manifest: "./data/muscle-manifest.json",
     regions: ["Upper body", "Core / torso", "Lower body"],
     proofNote: "Selected major structures for orientation — not a complete anatomy set. Lats, rectus abdominis and erector spinae are current gaps. This is one reference configuration; anatomy varies between people.",
   };
@@ -434,7 +434,7 @@ function renderAtlas(layerType: "muscles" | "bones"): void {
   };
 
   viewer = new BodyViewer(canvas, setStatus, setMetrics, setSelected);
-  Promise.all([fetch("/data/body-manifest.json"), fetch(layerConfig.manifest), fetch("/data/foundation-content.json")])
+  Promise.all([fetch("./data/body-manifest.json"), fetch(layerConfig.manifest), fetch("./data/foundation-content.json")])
     .then(async ([bodyResponse, layerResponse, contentResponse]) => {
       if (!bodyResponse.ok || !layerResponse.ok || !contentResponse.ok) throw new Error("The local anatomy content could not be loaded.");
       return [await bodyResponse.json() as BodyManifest, await layerResponse.json() as MuscleManifest | BoneManifest, await contentResponse.json() as unknown] as const;

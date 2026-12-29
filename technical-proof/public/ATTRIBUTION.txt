@@ -1,0 +1,4 @@
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+Source: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+License: https://creativecommons.org/licenses/by/4.0/
+Atlas converts selected meshes to GLB, groups structures, and modifies the body surface for the educational preview.
